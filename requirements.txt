@@ -1,0 +1,8 @@
+opencv-python
+torch
+ultralytics
+numpy
+Pillow
+scipy
+scikit-learn
+face_recognition
